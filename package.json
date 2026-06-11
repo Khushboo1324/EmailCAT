@@ -1,0 +1,22 @@
+{
+  "name": "emailcat",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Monorepo for EmailCAT — Gmail categorization and LLM reply suggestions",
+  "workspaces": [
+    "frontend"
+  ],
+  "scripts": {
+    "start": "npm run frontend:dev",
+    "dev": "npm run frontend:dev",
+    "backend": "cd backend && poetry run uvicorn app.main:app --reload",
+    "frontend:dev": "npm --prefix frontend run dev",
+    "frontend:build": "npm --prefix frontend run build",
+    "frontend:lint": "npm --prefix frontend run lint",
+    "frontend:typecheck": "npm --prefix frontend run typecheck",
+    "install:all": "npm install && npm install --prefix frontend && cd backend && poetry install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}
