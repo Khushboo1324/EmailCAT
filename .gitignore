@@ -1,29 +1,31 @@
 # Environment
 .env
-.env.local
-.env.development
-.env.production
+.env.*
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+**/node_modules/
+backend/.venv/
+.venv/
+.poetry/
 
 # Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
 .coverage
 coverage.xml
-backend/.venv/
-backend/.env
 
-# Node / frontend
-node_modules/
-frontend/node_modules/
+# Build Outputs
+dist/
+build/
 frontend/dist/
 frontend/.vite/
-frontend/.eslintcache
-build/
-.venv/
-.poetry/
-# OS files
-.DS_Store
-Thumbs.db
+*.log
